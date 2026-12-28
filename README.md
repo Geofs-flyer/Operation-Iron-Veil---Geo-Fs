@@ -1,3 +1,35 @@
+HUDS
+
+<img width="648" height="450" alt="Screenshot 2026-12-26 121603" src="https://github.com/user-attachments/assets/3bec38e5-745c-4841-bf22-c29a703a9beb" />
+<img width="567" height="467" alt="Screenshot 2026-12-26 121534" src="https://github.com/user-attachments/assets/cf09efee-a70c-4eef-829e-136a64e5261c" />
+<img width="575" height="571" alt="Screenshot 2026-12-26 121524" src="https://github.com/user-attachments/assets/ecf003c5-bf25-48dc-a876-226d1eea1639" />
+
+TANKER IMAGES
+
+<img width="1225" height="537" alt="Screenshot 2026-12-27 024104" src="https://github.com/user-attachments/assets/80cef201-00a0-4128-a834-4a29746390ac" />
+<img width="1096" height="457" alt="Screenshot 2026-12-27 024051" src="https://github.com/user-attachments/assets/91454c61-f267-44ff-b176-b28a6ff01e38" />
+<img width="1375" height="727" alt="Screenshot 2026-12-27 023800" src="https://github.com/user-attachments/assets/4b0588f1-4cca-4266-b484-3d2fef5e7d48" />
+<img width="630" height="337" alt="Screenshot 2026-12-27 023631" src="https://github.com/user-attachments/assets/541573df-7eec-48ce-a998-e8bb000a65e1" />
+<img width="1125" height="621" alt="Screenshot 2026-12-27 023549" src="https://github.com/user-attachments/assets/a1f1dce3-ef70-4e47-8930-c6622261c1e4" />
+
+BOMBINGS
+
+<img width="1056" height="510" alt="Screenshot 2026-12-27 192639" src="https://github.com/user-attachments/assets/c2807d35-b7e1-4cb8-ab2c-586d4fdc5537" />
+<img width="1470" height="572" alt="Screenshot 2026-12-27 024416" src="https://github.com/user-attachments/assets/ca506e2a-4a8c-4e53-b34c-1fd94ece3e72" />
+<img width="1420" height="727" alt="Screenshot 2026-12-27 022547" src="https://github.com/user-attachments/assets/86e71824-b3dd-4c83-bb55-f02af2e37158" />
+<img width="852" height="432" alt="Screenshot 2026-12-26 235756" src="https://github.com/user-attachments/assets/d343700d-1cc7-4f0d-accd-0707b0883fc9" />
+
+FLARES
+
+<img width="1092" height="505" alt="Screenshot 2026-12-27 022020" src="https://github.com/user-attachments/assets/c7422a51-0632-4823-9ab4-174259671570" />
+
+MISSION
+
+<img width="1175" height="646" alt="Screenshot 2026-12-26 235949" src="https://github.com/user-attachments/assets/8d36a903-f30b-4210-b9a0-71e248dad348" />
+<img width="1372" height="740" alt="Screenshot 2026-12-26 235438" src="https://github.com/user-attachments/assets/90d9e200-2638-412a-b7af-2525d2fb36b3" />
+<img width="1392" height="687" alt="Screenshot 2026-12-26 122443" src="https://github.com/user-attachments/assets/45cc37d8-bead-4fd0-9092-1cb90139afac" />
+<img width="833" height="566" alt="Screenshot 2026-12-26 121446" src="https://github.com/user-attachments/assets/140fc5e4-0813-442b-b0b3-13058b08862c" />
+
 # Operation-Iron-Veil---Geo-Fs
 full combat mission for Geo-Fs
 
